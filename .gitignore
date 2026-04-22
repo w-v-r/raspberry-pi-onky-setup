@@ -1,0 +1,9 @@
+# Personal debug logs from the session that produced this repo
+terminal-output*.rtf
+terminal-output*.txt
+
+# macOS
+.DS_Store
+
+# Claude Code session state
+.claude/
