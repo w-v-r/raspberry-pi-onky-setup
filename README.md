@@ -34,7 +34,7 @@ Nothing else is changed — same apt dependencies, same OnnxStream clone, same `
 SSH into your Pi, then from its home directory:
 
 ```bash
-wget -q https://raw.githubusercontent.com/<your-user>/raspberry-pi-onky-setup/main/install-sd-fixed.sh
+wget -q https://raw.githubusercontent.com/w-v-r/raspberry-pi-onky-setup/main/install-sd-fixed.sh
 bash install-sd-fixed.sh
 ```
 
